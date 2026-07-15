@@ -1,9 +1,5 @@
 # Outguess Binary Installer
 
-![Bash](https://shields.io)
-![Platform](https://shields.io)
-![AIAssisted](https://shields.io)
-
 An automated, clean, and colorized script crafted to safely deploy the **Outguess** steganography tool onto Debian-based environments without dealing with tedious legacy compilation errors.
 
 > **Creator:** Maloy Roy Orko  
